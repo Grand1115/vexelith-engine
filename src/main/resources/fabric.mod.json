@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "vexelith_engine",
+  "version": "${version}",
+  "name": "Vexelith Engine",
+  "description": "Lightweight next-gen visual overhaul for Minecraft 26.4 featuring stylized volumetric clouds, atmospheric sun shafts, water reflections, and instant O-key shader presets with automatic Iris yield detection.",
+  "authors": [
+    "Vexelith"
+  ],
+  "license": "CC0-1.0",
+  "icon": "assets/vexelith-engine/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vexelithengine.VexelithEngine"
+    ],
+    "client": [
+      "com.vexelithengine.client.VexelithEngineClient"
+    ]
+  },
+  "mixins": [
+    "vexelith-engine.mixins.json",
+    {
+      "config": "vexelith-engine.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabric-api": "*",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25"
+  }
+}
